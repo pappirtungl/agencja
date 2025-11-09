@@ -1,0 +1,10 @@
+@use 'variables' as *;
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .container {
+    padding: 0 $spacing-small;
+  }
+}

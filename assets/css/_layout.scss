@@ -1,0 +1,18 @@
+@use 'variables' as *;
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-medium;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-medium;
+}
+
+.column {
+  flex: 1;
+  min-width: 200px;
+}
